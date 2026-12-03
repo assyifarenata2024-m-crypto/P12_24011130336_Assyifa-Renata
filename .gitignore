@@ -1,0 +1,6 @@
+**/build/
+**/.dart_tool/
+**/.idea/
+**/windows/flutter/ephemeral/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
